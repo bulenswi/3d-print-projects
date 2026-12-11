@@ -4,6 +4,8 @@
 
 Designed by Wim Bulens — Belgium.
 
+**Personal website:** [www.wimbulens.be](https://www.wimbulens.be)
+
 A collection of practical 3D-printable designs, replacement parts and custom technical solutions. I use FreeCAD and a Bambu Lab P2S to solve everyday problems and encourage repair instead of replacement.
 
 ## Project library

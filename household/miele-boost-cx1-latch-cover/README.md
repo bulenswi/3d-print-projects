@@ -12,6 +12,20 @@ The design evolved through iterative prototypes, with three snap-fit hooks, rein
 
 Prototype material: PETG. Printer: Bambu Lab P2S.
 
+## Project photos
+
+| Before repair | After repair — V19 fitted |
+| --- | --- |
+| <img src="images/before-repair.jpg" alt="Dust container before repair, with missing latch cover" width="320"> | <img src="images/after-repair.jpg" alt="Blue V19 latch cover installed on the dust container" width="320"> |
+
+| Original latch close-up | Replacement cover detail |
+| --- | --- |
+| <img src="images/original-latch-closeup.jpg" alt="Original latch mechanism without cover" width="320"> | <img src="images/latch-cover-detail.jpg" alt="Close-up of blue 3D-printed latch cover" width="320"> |
+
+**Miele Boost CX1 vacuum cleaner**
+
+<img src="images/miele-boost-cx1.jpg" alt="Miele Boost CX1 vacuum cleaner" width="320">
+
 ## Downloads and links
 
 - [Download V19 STL](stl/Miele_Boost_CX1_Latch_Cover_V19.stl) — 55,284 bytes.
